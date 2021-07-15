@@ -1,0 +1,9 @@
+Syntax:
+```
+e.radar_(radar_args);
+```
+Acts exactly the same as CBOT builtin radar instruction, but takes RadarArgs structure as argument.
+
+**radar_args: RadarArgs**
+
+Radar arguments.
