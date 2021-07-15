@@ -1,7 +1,7 @@
 Syntax:
 
 ```
-normalize_angle(angle);
+e.normalize_angle(angle);
 ```
 
 Normalizes angle to range from -180 to 180. This function is needed to make the shortest turn. 
