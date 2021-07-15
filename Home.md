@@ -19,11 +19,11 @@ This class contains common functions to use in other CBOT programs.
 1. go_power_station
 1. go_repair
 1. orient
-1. radar_
-1. radarall_
+1. [radar_](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_)
+1. [radarall_](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radarall_)
 1. radar_best_cell
-1. radar_item
-1. radar_wait
+1. [radar_item](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_item)
+1. [radar_wait](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_wait)
 
 ### Instructions only for grabbers
 
