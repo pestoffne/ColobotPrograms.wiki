@@ -1,5 +1,3 @@
-# Instruction normalize_angle
-
 Syntax:
 
 ```
