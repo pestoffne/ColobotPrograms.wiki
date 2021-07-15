@@ -7,3 +7,7 @@ Acts exactly the same as CBOT builtin radar instruction, but takes RadarArgs str
 **radar_args: RadarArgs**
 
 Radar arguments.
+
+**Return value: object**
+
+Found object.
