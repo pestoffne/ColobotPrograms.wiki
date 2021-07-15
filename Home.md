@@ -4,15 +4,26 @@ This class contains common functions to use in other CBOT programs.
 
 ### Bot instructions
 
+1. check_energy
+1. check_energy_loop
+1. check_shield
+1. goto_o
+1. goto_o_behind
+1. goto_p
+1. goto_pp
 1. goto_8
 1. goto_radar_item_position
 1. goto_radar_position
+1. goto_retries
+1. goto_straight
+1. go_power_station
 1. go_repair
 1. orient
-1. radar_item
-1. radar_wait
 1. radar_
 1. radarall_
+1. radar_best_cell
+1. radar_item
+1. radar_wait
 
 ### Instructions only for grabbers
 
@@ -25,6 +36,8 @@ This class contains common functions to use in other CBOT programs.
 1. fill_bot
 1. goto_grab
 1. go_switch_cell
+1. grab_from_energy_cell
+1. grab_from_ground
 1. switch_cell
 1. switch_cell_quick
 1. switch_for
@@ -32,6 +45,7 @@ This class contains common functions to use in other CBOT programs.
 ### Instructions only for some bots
 
 1. aim_vertical_center
+1. fly_ground
 1. fly_to
 
 ### Categories sets
@@ -75,6 +89,7 @@ This class contains common functions to use in other CBOT programs.
 1. get_height
 1. get_next_position_line
 1. get_velocity
+1. grab_position
 1. inverse_direction
 1. is_blocked
 1. wait_for_cat
@@ -91,6 +106,7 @@ This class contains common functions to use in other CBOT programs.
 
 1. another_team
 1. cat_name
+1. contains
 1. point_2d_to_str
 1. point_3d_to_str
 1. to_int
