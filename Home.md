@@ -68,7 +68,7 @@ This class contains common functions to use in other CBOT programs.
 
 ### Math
 
-1. normalize_angle
+1. [normalize_angle](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-normalize_angle)
 1. min
 1. max
 1. min_max
