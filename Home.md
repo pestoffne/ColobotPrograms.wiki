@@ -14,7 +14,7 @@ This class contains common functions to use in other CBOT programs.
 1. radar_
 1. radarall_
 
-### Instructions for grabbers
+### Instructions only for grabbers
 
 1. dock_to_ship
 1. drop_to_converter
@@ -29,7 +29,7 @@ This class contains common functions to use in other CBOT programs.
 1. switch_cell_quick
 1. switch_for
 
-### Instructions for some bots
+### Instructions only for some bots
 
 1. aim_vertical_center
 1. fly_to
@@ -44,20 +44,13 @@ This class contains common functions to use in other CBOT programs.
 1. is_item
 1. is_structure
 1. is_winged_bot
-1. list_aliens()
-1. list_bots()
-1. list_buildable()
-1. list_bushes()
-1. list_healable()
-1. list_objects_with_slot()
-1. list_recyclable()
-
-### Debugging functions
-
-1. assert
-1. assert_equal
-1. benchmark
-1. log
+1. list_aliens
+1. list_bots
+1. list_buildable
+1. list_bushes
+1. list_healable
+1. list_objects_with_slot
+1. list_recyclable
 
 ### Math
 
@@ -68,6 +61,13 @@ This class contains common functions to use in other CBOT programs.
 1. random
 1. round_cell
 1. round_digits
+
+### Debugging functions
+
+1. assert
+1. assert_equal
+1. benchmark
+1. log
 
 ### Public helper functions
 
