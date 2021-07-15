@@ -13,7 +13,7 @@ This class contains common functions to use in other CBOT programs.
 1. goto_pp
 1. goto_8
 1. goto_radar_item_position
-1. goto_radar_position
+1. [goto_radar_position](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-goto_radar_position)
 1. goto_retries
 1. goto_straight
 1. go_power_station
@@ -21,7 +21,7 @@ This class contains common functions to use in other CBOT programs.
 1. orient
 1. [radar_](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_)
 1. [radarall_](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radarall_)
-1. radar_best_cell
+1. [radar_best_cell](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_best_cell)
 1. [radar_item](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_item)
 1. [radar_wait](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-radar_wait)
 
@@ -34,7 +34,7 @@ This class contains common functions to use in other CBOT programs.
 1. drop_to_helix
 1. factory_bot
 1. fill_bot
-1. goto_grab
+1. [goto_grab](https://github.com/pestoffne/ColobotPrograms/wiki/Instruction-goto_grab)
 1. go_switch_cell
 1. grab_from_energy_cell
 1. grab_from_ground
